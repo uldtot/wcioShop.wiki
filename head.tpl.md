@@ -1,6 +1,7 @@
 This is an example of what /template-pars/head.tpl could look like:
 
-`<!DOCTYPE HTML>
+`
+<!DOCTYPE HTML>
 <html lang="en">
 <head>
 <meta charset="utf-8">
