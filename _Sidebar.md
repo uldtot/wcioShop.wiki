@@ -8,5 +8,7 @@
 ## Template documentation
 [Required .tpl files](https://github.com/websitecareio/wcioShop/wiki/Required-tpl-files)
 
+[head.tpl](https://github.com/websitecareio/wcioShop/wiki/head.tpl)
+
 ## Developer documentation
 [When to use settings or template-functions](https://github.com/websitecareio/wcioShop/wiki/When-to-use-settings-for-storing-value-and-when-to-use-template-functions)
