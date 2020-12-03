@@ -7,6 +7,8 @@
 
 [How do i get more functions / features](https://github.com/websitecareio/wcioShop/wiki/How-do-i-get-more-functions---features)
 
+[Warning: Undefined array key](https://github.com/websitecareio/wcioShop/wiki/I-see-Warning:-Undefined-array-key-%22xxxxxx%22-on-my-site)
+
 ## Template documentation
 [Required .tpl files](https://github.com/websitecareio/wcioShop/wiki/Required-tpl-files)
 
