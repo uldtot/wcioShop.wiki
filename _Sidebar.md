@@ -5,6 +5,8 @@
 
 [How do i log on as administrator](https://github.com/websitecareio/wcioShop/wiki/How-do-I-log-on-as-an-administrator)
 
+[How do i get more functions / features](https://github.com/websitecareio/wcioShop/wiki/How-do-i-get-more-functions---features)
+
 ## Template documentation
 [Required .tpl files](https://github.com/websitecareio/wcioShop/wiki/Required-tpl-files)
 
