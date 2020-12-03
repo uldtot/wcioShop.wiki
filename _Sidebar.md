@@ -9,6 +9,8 @@
 
 [Warning: Undefined array key](https://github.com/websitecareio/wcioShop/wiki/I-see-Warning:-Undefined-array-key-%22xxxxxx%22-on-my-site)
 
+[What does the order status mean](https://github.com/websitecareio/wcioShop/wiki/What-does-the-order-status-mean)
+
 ## Template documentation
 [Required .tpl files](https://github.com/websitecareio/wcioShop/wiki/Required-tpl-files)
 
