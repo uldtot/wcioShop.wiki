@@ -13,7 +13,9 @@
 
 ## Template documentation
 [Required .tpl files](https://github.com/websitecareio/wcioShop/wiki/Required-tpl-files)
+
 [templateFunctions](https://github.com/websitecareio/wcioShop/wiki/templateFunctions)
+
 [head.tpl](https://github.com/websitecareio/wcioShop/wiki/head.tpl)
 
 ## Developer documentation
