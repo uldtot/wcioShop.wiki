@@ -1,18 +1,12 @@
-TemplateFunctions is a system designed to efficiently load only the necessary code for web pages. Here's a simplified explanation:
+What is templateFunctions
+Template function are a system desgined to only load the code that is needed. Its quite simple. 
+After SEO is loaded and we have checked for a cached version of the current page then we start to load a fresh one by including the templateFunctions.php file.
+First we find out what template files to load (from the seo.php file). All parts load head.tpl , header.tpl and footer.tpl but then we load more templates based on the current URL.
+Example the homepage loads index.tpl (row in the database) tell us this.
 
-After the SEO (Search Engine Optimization) setup is loaded and a cached version of the current page is checked, the system begins to load a fresh page by including the "templateFunctions.php" file.
+Inside the index.tpl we can then find a section called featured products.
 
-The "templateFunctions.php" file determines which template files to load based on the current URL. All pages include "head.tpl," "header.tpl," and "footer.tpl," but additional templates are loaded based on the specific page being accessed.
-
-For example, the homepage loads "index.tpl," which corresponds to a row in the database.
-
-Inside "index.tpl," there is a section called "featured products," which is yet to be loaded.
-
-To load the additional content, "templateFunctions.php" looks for a variable named "$xxxxxxxx" in the "index.tpl" file. Then, it searches for a corresponding ".php" file with that name in the "template-functions" directory.
-
-Here is an example of code from the index.tpl file:
-
-`<div class="col-md-12"><h2>Featured products</h2></div>
+<div class="col-md-12"><h2>Featured products</h2></div>
 	 {section name=product loop=$displayRandomProducts}
 	<div class="col-md-3">
 		<div href="{$displayRandomProducts[product].url}" class="card card-product-grid">
@@ -30,10 +24,8 @@ Here is an example of code from the index.tpl file:
 	{/section}
 
 </div> <!-- row.// -->
-`
 
-If the file with the matching name is found, "templateFunctions.php" includes it along with its functions. This allows the template to be extended with more files that are only loaded on pages where they are needed.
+We havent loaded this yet, but what templateFunctions.php does is finding the variable name $xxxxxxxx and then looking in the directory template-functions for a .php file with that name.
+if the name exists, it will include the file and its functions. This way you can extend the template with more files and only load them on a the pages where its needed.
 
-For instance, the file "displayRandomProducts.php" contains a lot of code, but the essential part is that it assigns products to the variable used in the "index.tpl" file.
-
-In summary, TemplateFunctions is a mechanism that dynamically loads specific code for each web page, optimizing the loading process by including only the necessary components and allowing for modular extension of templates.
+Inside the file displayRandomProducts.php we find a lot of code. But the important thing is , it is assigning the products to the variable we are using in the index.tpl file.
