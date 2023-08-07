@@ -11,8 +11,8 @@ Inside "index.tpl," there is a section called "featured products," which is yet 
 To load the additional content, "templateFunctions.php" looks for a variable named "$xxxxxxxx" in the "index.tpl" file. Then, it searches for a corresponding ".php" file with that name in the "template-functions" directory.
 
 Here is an example of code from the index.tpl file:
-`
-<div class="col-md-12"><h2>Featured products</h2></div>
+
+`<div class="col-md-12"><h2>Featured products</h2></div>
 	 {section name=product loop=$displayRandomProducts}
 	<div class="col-md-3">
 		<div href="{$displayRandomProducts[product].url}" class="card card-product-grid">
