@@ -8,25 +8,25 @@ Example the homepage loads index.tpl (row in the database) tell us this.
 
 Inside the index.tpl we can then find a section called featured products.
 
-+<div class="col-md-12"><h2>Featured products</h2></div>
-	 {section name=product loop=$displayRandomProducts}
-	<div class="col-md-3">
-		<div href="{$displayRandomProducts[product].url}" class="card card-product-grid">
-			<a href="{$displayRandomProducts[product].url}" class="img-wrap"> <img src="/uploads/{$displayRandomProducts[product].image}"> </a>
-			<figcaption class="info-wrap">
-				<a href="{$displayRandomProducts[product].url}" class="title" style="height:45px;">{$displayRandomProducts[product].name}</a>
-				{if isset($settingCatalogMode)}
-					{if $settingCatalogMode != "1"}
-					<div class="price mt-1">{{{$displayRandomProducts[product].price}+{$displayRandomProducts[product].price}*20/100}|number_format:2:",":"."} kr.</div> <!-- price-wrap.// -->
-					{/if}
-				{/if}
-			</figcaption>
-		</div>
-	</div> <!-- col.// -->
-	{/section}
+				<div class="col-md-12"><h2>Featured products</h2></div>
+					{section name=product loop=$displayRandomProducts}
+					<div class="col-md-3">
+						<div href="{$displayRandomProducts[product].url}" class="card card-product-grid">
+							<a href="{$displayRandomProducts[product].url}" class="img-wrap"> <img src="/uploads/{$displayRandomProducts[product].image}"> </a>
+							<figcaption class="info-wrap">
+								<a href="{$displayRandomProducts[product].url}" class="title" style="height:45px;">{$displayRandomProducts[product].name}</a>
+								{if isset($settingCatalogMode)}
+									{if $settingCatalogMode != "1"}
+									<div class="price mt-1">{{{$displayRandomProducts[product].price}+{$displayRandomProducts[product].price}*20/100}|number_format:2:",":"."} kr.</div> <!-- price-wrap.// -->
+									{/if}
+								{/if}
+							</figcaption>
+						</div>
+					</div> <!-- col.// -->
+					{/section}
 
-</div> <!-- row.// -->
-+
+				</div> <!-- row.// -->
+
 
 We havent loaded this yet, but what templateFunctions.php does is finding the variable name $xxxxxxxx and then looking in the directory template-functions for a .php file with that name.
 if the name exists, it will include the file and its functions. This way you can extend the template with more files and only load them on a the pages where its needed.
