@@ -32,3 +32,6 @@ We havent loaded this yet, but what templateFunctions.php does is finding the va
 if the name exists, it will include the file and its functions. This way you can extend the template with more files and only load them on a the pages where its needed.
 
 Inside the file displayRandomProducts.php we find a lot of code. But the important thing is , it is assigning the products to the variable we are using in the index.tpl file.
+
+## Is this not slow to load files this way?
+Yes and no. Think of template functions as plugins known from other systems. Except it only loads the functions if they are used. It does check for each file, but that is a very low-performance hit (~20ms).
