@@ -23,4 +23,7 @@ The way you should this of the setting table is like this: Can the store work wi
 If the answer is **No**, then its a setting for the table, and if the answer is **Yes**, then it's a template-function OR if you want the setting to have its own place in /admin then it's a template-function.
 
 ## Can you have both template functions and settings
-Yes, it is possible to add settings to a template function. Currently, the plan is not to do this but instead, all settings from template-functions will be in a separate table. Generally, you should not be adding settings manually but use template functions to do this and let the system handle it. 
+Yes, it is possible to add settings to a template function. Currently, the plan is not to do this but instead, all settings from template-functions will be in a separate table. 
+
+Generally, you should not be adding settings manually but use template functions to do this and let the system handle it. 
+This will be demonstrated how in the future ("maintenance mode" will be a template function to demonstrate this)
