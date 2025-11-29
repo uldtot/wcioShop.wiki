@@ -16,10 +16,11 @@ wcioshop_<entity>  (snake_case, plural)
 ```
 
 **Rules**
-- Prefix `wcioshop_` is used for all main entity tables to separate them from other systems.
+- Prefix `wcioshop_` is used for **all tables**, including join tables.
 - Use **snake_case** and **lowercase only**.
 - Use **plural** for all main entity tables (tables that store actual data objects).
-- Use **singular_singular** (no prefix) for many-to-many join tables because each row represents a single relation between two entities.
+- Use **wcioshop_singular_singular** for many-to-many join tables because each row represents a single relation between two entities.
+
 
 **Examples**
 ```
@@ -27,7 +28,7 @@ wcioshop_users -- entity table (plural)
 wcioshop_products -- entity table (plural)
 wcioshop_orders -- entity table (plural)
 wcioshop_order_items -- entity table (plural)
-wcioshop_product_category -- join table (singular_singular, no prefix)
+wcioshop_product_category -- join table (singular_singular)
 ```
 
 ---
@@ -193,9 +194,9 @@ searchQuery
 | Area | Format | Example |
 |------|--------|---------|
 | Table names | wcioshop_<plural> | `wcioshop_orders` |
-| Join tables | singular_singular | `product_category` |
+| Join tables | singular_singular | `wcioshop_product_category` |
 | Columns | snake_case | `user_id`, `created_at` |
 | PHP files | snake_case.php | `ajax_search.php` |
-| PHP variables | camelCase | `$order_total` |
+| PHP variables | camelCase | `$orderTotal` |
 | JS variables | camelCase | `orderTotal` |
 | JS constants | SCREAMING_SNAKE_CASE | `API_URL` |
