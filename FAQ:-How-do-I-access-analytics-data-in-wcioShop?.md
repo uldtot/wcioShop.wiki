@@ -1,4 +1,3 @@
-# FAQ: How do I access analytics data in wcioShop?
 wcioShop does not include any built-in analytics tools, and there are currently no plans to add native analytics support. Implementing a complete analytics system is a large standalone project, and existing dedicated solutions already provide far better functionality and flexibility.
 
 Instead of integrating analytics directly into the core, the goal is to keep wcioShop lightweight and focused on its primary purpose.
