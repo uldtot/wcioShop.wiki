@@ -24,3 +24,7 @@
 [When to use settings or template-functions](https://github.com/websitecareio/wcioShop/wiki/When-to-use-settings-for-storing-value-and-when-to-use-template-functions)
 
 [Naming conventions ](https://github.com/uldtot/wcioShop/wiki/Naming-Conventions)
+
+## FAQ
+[Analytics ](https://github.com/uldtot/wcioShop/wiki/FAQ:-How-do-I-access-analytics-data-in-wcioShop%3F)
+
